@@ -1,0 +1,37 @@
+# OTTER: a small multicycle RV32I core. Its RTL is not in this repo; point
+# these paths at your copy. The memory stays outside the block (otter_core.sv).
+name: otter-speed
+design:
+  top: otter_core
+  clock: CLK
+  sources:
+    - ../designs/otter/otter_core.sv
+    - ~/Documents/Sophomore/OTTER233/PC.sv
+    - ~/Documents/Sophomore/OTTER233/PC_MUX.sv
+    - ~/Documents/Sophomore/OTTER233/PC_REG.sv
+    - ~/Documents/Sophomore/OTTER233/REG_FILE.sv
+    - ~/Documents/Sophomore/OTTER233/FourMux.sv
+    - ~/Documents/Sophomore/OTTER233/TwoMux.sv
+    - ~/Documents/Sophomore/OTTER233/ALU.sv
+    - ~/Documents/Sophomore/OTTER233/BAG.sv
+    - ~/Documents/Sophomore/OTTER233/BCG.sv
+    - ~/Documents/Sophomore/OTTER233/CU_DCDR.sv
+    - ~/Documents/Sophomore/OTTER233/CU_FSM.sv
+    - ~/Documents/Sophomore/OTTER233/ImmediateGenerator.sv
+flow:
+  USE_SLANG: true
+  FP_CORE_UTIL: 40
+  # Repair timing at the two worst corners instead of all nine, which is much
+  # faster. The final timing check still covers all nine.
+  RSZ_CORNERS: [max_ss_100C_1v60, min_ff_n40C_1v95]
+  CTS_CORNERS: [max_ss_100C_1v60, min_ff_n40C_1v95]
+  PL_RESIZER_HOLD_SLACK_MARGIN: 0.02
+  # Before routing, wire delay is an estimate, and here the routed paths came out
+  # about 3.5 ns slower. Ask for that much extra so repair does not stop early.
+  PL_RESIZER_SETUP_SLACK_MARGIN: 4
+knobs:
+  flow:
+    CLOCK_PERIOD: [40, 37, 35]
+run:
+  jobs: 3
+  timeout_minutes: 90

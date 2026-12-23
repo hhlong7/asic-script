@@ -19,7 +19,7 @@ WARNINGS = {
     "max_cap_violations": "design__max_cap_violation__count",
 }
 FIXED_COLUMNS = [
-    "status", "passed", "why_not", "timing_stage", "clock_mhz", "fmax_est_mhz",
+    "status", "passed", "why_not", "timing_stage", "clock_mhz",
     "setup_ws", "setup_wns", "setup_tns", "setup_corner",
     "hold_ws", "hold_wns", "hold_tns", "hold_corner",
     "cell_area_um2", "die_area_um2", "cell_count", "power_mw", "power_corner",
@@ -48,8 +48,6 @@ def parse_run(folder, power_corner=DEFAULT_POWER_CORNER):
     row["clock_mhz"] = round(1000 / period, 2)
     if timing_step:
         _add_timing(row, results.read_state(timing_step)["metrics"])
-    if "setup_ws" in row:
-        row["fmax_est_mhz"] = round(1000 / (period - row["setup_ws"]), 2)
 
     row["cell_area_um2"] = metrics.get("design__instance__area__stdcell",
                                        metrics.get("design__instance__area"))

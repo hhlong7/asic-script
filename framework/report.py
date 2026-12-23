@@ -70,11 +70,13 @@ def fmax_rows(rows, knobs):
     return table
 
 
-def plot_pareto(rows, knobs, rtl_knobs, path):
+def plot_pareto(rows, knobs, path):
     done = [row for row in rows if row["timing_stage"] == "post-layout"]
-    variants = list(dict.fromkeys(label(row, rtl_knobs) for row in done))
+    # One color per configuration, or a single color if there are too many to tell apart.
+    others = [knob for knob in knobs if knob != CLOCK]
+    variants = list(dict.fromkeys(label(row, others) for row in done))
     if len(variants) > len(SERIES):
-        variants, rtl_knobs = ["default"], []
+        others, variants = [], ["default"]
     figure, axes = plt.subplots(1, 2, figsize=(11, 4.6))
     figure.subplots_adjust(wspace=0.28)
     for axis, column, scale, title in (
@@ -84,7 +86,7 @@ def plot_pareto(rows, knobs, rtl_knobs, path):
             points = {True: [], False: []}
             for row in done:
                 value = number(row, column)
-                if value is not None and label(row, rtl_knobs) == variant:
+                if value is not None and label(row, others) == variant:
                     points[row["passed"]].append((number(row, "clock_mhz"), value * scale))
             front = pareto_front(points[True])
             axis.plot(*zip(*front) if front else ([], []), color=color, linewidth=2, zorder=2)
@@ -96,8 +98,8 @@ def plot_pareto(rows, knobs, rtl_knobs, path):
                          label="failed" if len(variants) == 1 else f"{variant}, failed")
         axis.set_title(title)
         axis.set_xlabel("Target clock (MHz)")
-        axis.set_ylim(bottom=0)
         axis.margins(x=0.1)
+        axis.set_ylim(0, 1.1 * max(number(row, column) or 0 for row in done) * scale)
     handles, labels = axes[0].get_legend_handles_labels()
     figure.legend(handles, labels, loc="upper center", ncol=len(labels), frameon=False,
                   bbox_to_anchor=(0.5, 1.06))
@@ -162,9 +164,14 @@ def markdown_table(header, rows):
     return "\n".join(lines + ["| " + " | ".join(str(cell) for cell in row) + " |" for row in rows])
 
 
-def build(folder, name, knobs, rtl_knobs, toolchain):
+def build(folder, name, knobs, toolchain):
     folder = Path(folder)
     rows = read_results(folder / "results.csv")
+    if (folder / "fmax_estimates.csv").is_file():
+        with open(folder / "fmax_estimates.csv") as handle:
+            found = {row["run_id"]: row["fmax_est_mhz"] for row in csv.DictReader(handle)}
+        for row in rows:
+            row["fmax_est_mhz"] = found.get(row["run_id"], "")
     done = [row for row in rows if row["timing_stage"] == "post-layout"]
     passed = [row for row in rows if row["passed"]]
     corners = sum(1 for key in rows[0] if key.startswith("setup_ws@")) if done else 0
@@ -179,7 +186,7 @@ def build(folder, name, knobs, rtl_knobs, toolchain):
         f"({toolchain['scl']}).", "",
     ]
     if done:
-        plot_pareto(rows, knobs, rtl_knobs, folder / "pareto.png")
+        plot_pareto(rows, knobs, folder / "pareto.png")
         table = fmax_rows(rows, knobs)
         plot_fmax(table, folder / "fmax.png")
         plot_heatmap(rows, knobs, folder / "slack_heatmap.png")
@@ -190,9 +197,10 @@ def build(folder, name, knobs, rtl_knobs, toolchain):
             f"Power is at {power_corner} with the tool's default activity, not a real workload.", "",
             "## Fmax", "", "![Fmax per configuration](fmax.png)", "",
             markdown_table(["Configuration", "Fastest clock passed (MHz)", "Estimate (MHz)"],
-                           [[key, f"{v['met']:.1f}" if v["met"] else "none", f"{v['estimate']:.1f}"]
+                           [[key, f"{v['met']:.1f}" if v["met"] else "none", f"{v['estimate']:.1f}" if v["estimate"] else "-"]
                             for key, v in table.items()]), "",
-            "The estimate is 1 / (period - worst setup slack). No run was made at that clock, "
+            "The estimate is the clock at which the worst setup slack of a finished layout would "
+            "be zero, taking the best run of each configuration. No run was made at that clock, "
             "and it ignores hold and DRC.", "",
             "## Slack by corner", "", "![Slack heatmap](slack_heatmap.png)", "",
         ]

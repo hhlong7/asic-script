@@ -50,6 +50,20 @@ proc buffer_on {net} {
 
 set out [open $::env(STA_OUT) w]
 puts $out "check\tslack\tstart\tend\tpins"
+
+# The single worst setup path of each kind. The fmax estimate needs all four,
+# because input and output delays grow with the clock period.
+set inputs [all_inputs -no_clocks]
+foreach {kind args} [list \
+    in2out [list -from $inputs -to [all_outputs]] \
+    in2reg [list -from $inputs -to [all_registers -data_pins]] \
+    reg2out [list -from [all_registers -clock_pins] -to [all_outputs]] \
+    reg2reg [list -from [all_registers -clock_pins] -to [all_registers -data_pins]]] {
+    foreach path [find_timing_paths {*}$args -path_delay max] {
+        puts $out "$kind\t[get_property $path slack]\t-\t-\t0"
+    }
+}
+
 foreach {check delay} {setup max hold min} {
     set paths [find_timing_paths -path_delay $delay -sort_by_slack \
         -group_path_count $::env(STA_COUNT) -unique_paths_to_endpoint]

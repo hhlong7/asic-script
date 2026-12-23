@@ -90,12 +90,12 @@ def do_paths(sweep, toolchain, args):
     grouped = paths.group(found, sweep.report.get("module_depth", 1))
     target = report_dir(sweep) / "path_groups.csv"
     paths.write_rows(grouped, target)
+    paths.write_rows(paths.estimates(found, folders), report_dir(sweep) / "fmax_estimates.csv")
     print(f"{len(found)} paths from {len(folders)} runs; wrote {target}")
 
 
-def do_report(sweep, toolchain, raw_knobs):
-    rtl_knobs = [k for k in sweep.knob_names if k not in (raw_knobs.get("flow") or {})]
-    print(f"wrote {report.build(report_dir(sweep), sweep.name, sweep.knob_names, rtl_knobs, toolchain)}")
+def do_report(sweep, toolchain):
+    print(f"wrote {report.build(report_dir(sweep), sweep.name, sweep.knob_names, toolchain)}")
 
 
 def main():
@@ -124,8 +124,7 @@ def main():
     if args.command in ("paths", "all"):
         do_paths(sweep, toolchain, args)
     if args.command in ("report", "all"):
-        raw = matrix.yaml.safe_load(args.config.read_text())
-        do_report(sweep, toolchain, raw.get("knobs") or {})
+        do_report(sweep, toolchain)
 
 
 if __name__ == "__main__":

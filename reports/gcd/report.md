@@ -21,7 +21,7 @@ Each line joins the passing runs that no other run beats on both speed and cost.
 | WIDTH 8 | 100.0 | 179.4 |
 | WIDTH 16 | 100.0 | 151.1 |
 
-The estimate is 1 / (period - worst setup slack). No run was made at that clock, and it ignores hold and DRC.
+The estimate is the clock at which the worst setup slack of a finished layout would be zero, taking the best run of each configuration. No run was made at that clock, and it ignores hold and DRC.
 
 ## Slack by corner
 

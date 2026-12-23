@@ -22,7 +22,6 @@ def test_passing_run_matches_the_raw_reports():
     assert len([key for key in row if key.startswith("setup_ws@")]) == 9
     assert row["cell_area_um2"] == pytest.approx(2099.51)   # without fill cells
     assert row["cell_count"] == 238
-    assert row["fmax_est_mhz"] == pytest.approx(1000 / (10 - 3.6634763), abs=0.01)
 
 
 def test_power_comes_from_the_named_corner():

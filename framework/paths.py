@@ -63,6 +63,34 @@ def query(folder, corner, count, toolchain):
                  "pins": int(row["pins"])} for row in csv.DictReader(handle, delimiter="\t")]
 
 
+def fmax_estimate(kinds, period, io_percent):
+    """The clock (MHz) at which the worst setup slack would be zero.
+
+    LibreLane gives inputs and outputs a percentage of the period each. A path
+    from an input to an output at 20% has only 60% of the period for logic, so
+    its slack changes by 0.6 ns for each ns of period.
+    """
+    share = io_percent / 100
+    ports = {"in2out": 2, "in2reg": 1, "reg2out": 1, "reg2reg": 0}
+    periods = [period - slack / (1 - share * ports[kind]) for kind, slack in kinds]
+    return round(1000 / max(periods), 2) if periods else None
+
+
+def estimates(found, folders):
+    """One row per run: the estimate over every corner."""
+    rows = []
+    for folder in folders:
+        settings = json.loads((results.flow_dir(folder) / "resolved.json").read_text())
+        # A custom SDC sets its own delays, so treat them as fixed.
+        custom = settings.get("SIGNOFF_SDC_FILE") or settings.get("PNR_SDC_FILE")
+        io_percent = 0 if custom else float(settings["IO_DELAY_CONSTRAINT"])
+        kinds = [(path["check"], path["slack"]) for path in found
+                 if path["run_id"] == folder.name and path["check"] not in ("setup", "hold")]
+        rows.append({"run_id": folder.name, "fmax_est_mhz": fmax_estimate(
+            kinds, float(settings["CLOCK_PERIOD"]), io_percent)})
+    return rows
+
+
 def query_all(folders, count, toolchain, jobs):
     tasks = [(folder, corner) for folder in folders for corner in corners_of(folder)]
     with ThreadPoolExecutor(jobs) as pool:
@@ -82,6 +110,8 @@ def group(paths, depth=1):
     """One row per run, corner, check and pair of modules, worst first."""
     groups = defaultdict(list)
     for path in paths:
+        if path["check"] not in ("setup", "hold"):
+            continue
         key = (path["run_id"], path["corner"], path["check"],
                module_of(path["start"], depth), module_of(path["end"], depth))
         groups[key].append(path)

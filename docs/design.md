@@ -29,7 +29,9 @@ Python starts the `librelane` command in Docker, one container per run.
 5. **Passing** means a finished layout, no setup or hold violation at any
    corner, no DRC errors and a clean LVS.
 6. **Fmax.** "Met" is the fastest clock a passing run was given. "Estimated" is
-   1 / (period - worst setup slack) from post-layout timing. They are never mixed.
+   the clock at which a finished layout's worst setup slack would be zero. It
+   allows for input and output delays being a percentage of the period. The two
+   are never mixed.
 
 ## Out of scope
 
