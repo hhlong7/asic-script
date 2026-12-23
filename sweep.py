@@ -108,7 +108,7 @@ def main():
     parser.add_argument("--screen", action="store_true", help="stop after pre-layout timing")
     parser.add_argument("--best", type=int, metavar="N", help="only the best N screened runs")
     parser.add_argument("--retry-failed", action="store_true", help="run failed runs again")
-    args = parser.parse_args()
+    args = parser.parse_intermixed_args()
     toolchain = matrix.load_toolchain()
     if args.command == "setup":
         return setup(toolchain)
