@@ -1,0 +1,585 @@
+run_id,corner,check,from_module,to_module,paths,worst_slack,violating,worst_start,worst_end
+1a518eb7e716,max_ff_n40C_1v95,hold,(top level),(top level),1,0.118026,0,done,done
+1a518eb7e716,max_ff_n40C_1v95,hold,datapath,datapath,20,0.125997,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,max_ff_n40C_1v95,hold,control,control,1,0.135283,0,control.busy,control.busy
+1a518eb7e716,max_ff_n40C_1v95,hold,control,datapath,12,0.269378,0,control.busy,datapath.y[14]
+1a518eb7e716,max_ff_n40C_1v95,hold,(top level),(chip pins),1,1.648086,0,done,port:done
+1a518eb7e716,max_ff_n40C_1v95,hold,datapath,(chip pins),15,1.771526,0,datapath.x[9],port:result[9]
+1a518eb7e716,max_ff_n40C_1v95,setup,(chip pins),datapath,32,2.887237,0,port:start,datapath.x[8]
+1a518eb7e716,max_ff_n40C_1v95,setup,(chip pins),control,1,3.303138,0,port:start,control.busy
+1a518eb7e716,max_ff_n40C_1v95,setup,(chip pins),(top level),1,3.356219,0,port:start,done
+1a518eb7e716,max_ff_n40C_1v95,setup,datapath,(chip pins),16,3.535113,0,datapath.x[11],port:result[11]
+1a518eb7e716,max_ss_100C_1v60,hold,control,control,1,0.902336,0,control.busy,control.busy
+1a518eb7e716,max_ss_100C_1v60,hold,datapath,datapath,6,0.92302,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,max_ss_100C_1v60,hold,(top level),(top level),1,0.933272,0,done,done
+1a518eb7e716,max_ss_100C_1v60,hold,(chip pins),datapath,20,1.229995,0,port:b[7],datapath.y[7]
+1a518eb7e716,max_ss_100C_1v60,hold,control,datapath,6,1.318409,0,control.busy,datapath.y[14]
+1a518eb7e716,max_ss_100C_1v60,hold,(top level),(chip pins),1,2.874625,0,done,port:done
+1a518eb7e716,max_ss_100C_1v60,hold,datapath,(chip pins),15,3.173948,0,datapath.x[9],port:result[9]
+1a518eb7e716,max_ss_100C_1v60,setup,datapath,datapath,32,-0.620052,32,datapath.y[6],datapath.x[0]
+1a518eb7e716,max_ss_100C_1v60,setup,datapath,(top level),1,0.617105,0,datapath.y[6],done
+1a518eb7e716,max_ss_100C_1v60,setup,datapath,control,1,0.687654,0,datapath.y[6],control.busy
+1a518eb7e716,max_ss_100C_1v60,setup,datapath,(chip pins),16,1.538301,0,datapath.x[11],port:result[11]
+1a518eb7e716,max_tt_025C_1v80,hold,datapath,datapath,19,0.336499,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,max_tt_025C_1v80,hold,control,control,1,0.340194,0,control.busy,control.busy
+1a518eb7e716,max_tt_025C_1v80,hold,(top level),(top level),1,0.346935,0,done,done
+1a518eb7e716,max_tt_025C_1v80,hold,control,datapath,13,0.563156,0,control.busy,datapath.y[14]
+1a518eb7e716,max_tt_025C_1v80,hold,(top level),(chip pins),1,1.992984,0,done,port:done
+1a518eb7e716,max_tt_025C_1v80,hold,datapath,(chip pins),15,2.163756,0,datapath.x[9],port:result[9]
+1a518eb7e716,max_tt_025C_1v80,setup,(chip pins),datapath,32,1.977076,0,port:start,datapath.x[0]
+1a518eb7e716,max_tt_025C_1v80,setup,(chip pins),control,1,2.632746,0,port:start,control.busy
+1a518eb7e716,max_tt_025C_1v80,setup,(chip pins),(top level),1,2.697215,0,port:start,done
+1a518eb7e716,max_tt_025C_1v80,setup,datapath,(chip pins),16,2.996768,0,datapath.x[11],port:result[11]
+1a518eb7e716,min_ff_n40C_1v95,hold,(top level),(top level),1,0.115078,0,done,done
+1a518eb7e716,min_ff_n40C_1v95,hold,datapath,datapath,20,0.12206,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,min_ff_n40C_1v95,hold,control,control,1,0.131326,0,control.busy,control.busy
+1a518eb7e716,min_ff_n40C_1v95,hold,control,datapath,12,0.256189,0,control.busy,datapath.y[14]
+1a518eb7e716,min_ff_n40C_1v95,hold,(top level),(chip pins),1,1.635923,0,done,port:done
+1a518eb7e716,min_ff_n40C_1v95,hold,datapath,(chip pins),15,1.757149,0,datapath.x[9],port:result[9]
+1a518eb7e716,min_ff_n40C_1v95,setup,(chip pins),datapath,32,2.951632,0,port:start,datapath.x[5]
+1a518eb7e716,min_ff_n40C_1v95,setup,(chip pins),control,1,3.357785,0,port:start,control.busy
+1a518eb7e716,min_ff_n40C_1v95,setup,(chip pins),(top level),1,3.404975,0,port:start,done
+1a518eb7e716,min_ff_n40C_1v95,setup,datapath,(chip pins),16,3.553062,0,datapath.x[11],port:result[11]
+1a518eb7e716,min_ss_100C_1v60,hold,control,control,1,0.893847,0,control.busy,control.busy
+1a518eb7e716,min_ss_100C_1v60,hold,datapath,datapath,6,0.911955,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,min_ss_100C_1v60,hold,(top level),(top level),1,0.926739,0,done,done
+1a518eb7e716,min_ss_100C_1v60,hold,(chip pins),datapath,18,1.250648,0,port:b[7],datapath.y[7]
+1a518eb7e716,min_ss_100C_1v60,hold,control,datapath,8,1.29326,0,control.busy,datapath.y[14]
+1a518eb7e716,min_ss_100C_1v60,hold,(top level),(chip pins),1,2.846692,0,done,port:done
+1a518eb7e716,min_ss_100C_1v60,hold,datapath,(chip pins),15,3.141998,0,datapath.x[9],port:result[9]
+1a518eb7e716,min_ss_100C_1v60,setup,datapath,datapath,32,-0.557781,32,datapath.y[6],datapath.x[0]
+1a518eb7e716,min_ss_100C_1v60,setup,datapath,(top level),1,0.656721,0,datapath.y[6],done
+1a518eb7e716,min_ss_100C_1v60,setup,datapath,control,1,0.726873,0,datapath.y[6],control.busy
+1a518eb7e716,min_ss_100C_1v60,setup,datapath,(chip pins),16,1.578806,0,datapath.x[11],port:result[11]
+1a518eb7e716,min_tt_025C_1v80,hold,datapath,datapath,19,0.330423,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,min_tt_025C_1v80,hold,control,control,1,0.335092,0,control.busy,control.busy
+1a518eb7e716,min_tt_025C_1v80,hold,(top level),(top level),1,0.342701,0,done,done
+1a518eb7e716,min_tt_025C_1v80,hold,control,datapath,13,0.545931,0,control.busy,datapath.y[14]
+1a518eb7e716,min_tt_025C_1v80,hold,(top level),(chip pins),1,1.976147,0,done,port:done
+1a518eb7e716,min_tt_025C_1v80,hold,datapath,(chip pins),15,2.144316,0,datapath.x[9],port:result[9]
+1a518eb7e716,min_tt_025C_1v80,setup,(chip pins),datapath,32,2.079882,0,port:start,datapath.x[0]
+1a518eb7e716,min_tt_025C_1v80,setup,(chip pins),control,1,2.718906,0,port:start,control.busy
+1a518eb7e716,min_tt_025C_1v80,setup,(chip pins),(top level),1,2.77543,0,port:start,done
+1a518eb7e716,min_tt_025C_1v80,setup,datapath,(chip pins),16,3.021418,0,datapath.x[11],port:result[11]
+1a518eb7e716,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.11676,0,done,done
+1a518eb7e716,nom_ff_n40C_1v95,hold,datapath,datapath,20,0.124062,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,nom_ff_n40C_1v95,hold,control,control,1,0.133125,0,control.busy,control.busy
+1a518eb7e716,nom_ff_n40C_1v95,hold,control,datapath,12,0.262056,0,control.busy,datapath.y[14]
+1a518eb7e716,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,1.641744,0,done,port:done
+1a518eb7e716,nom_ff_n40C_1v95,hold,datapath,(chip pins),15,1.763793,0,datapath.x[9],port:result[9]
+1a518eb7e716,nom_ff_n40C_1v95,setup,(chip pins),datapath,32,2.916022,0,port:start,datapath.x[5]
+1a518eb7e716,nom_ff_n40C_1v95,setup,(chip pins),control,1,3.325962,0,port:start,control.busy
+1a518eb7e716,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,3.378201,0,port:start,done
+1a518eb7e716,nom_ff_n40C_1v95,setup,datapath,(chip pins),16,3.545183,0,datapath.x[11],port:result[11]
+1a518eb7e716,nom_ss_100C_1v60,hold,control,control,1,0.897859,0,control.busy,control.busy
+1a518eb7e716,nom_ss_100C_1v60,hold,datapath,datapath,6,0.917428,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,nom_ss_100C_1v60,hold,(top level),(top level),1,0.930604,0,done,done
+1a518eb7e716,nom_ss_100C_1v60,hold,(chip pins),datapath,18,1.241482,0,port:b[7],datapath.y[7]
+1a518eb7e716,nom_ss_100C_1v60,hold,control,datapath,8,1.305385,0,control.busy,datapath.y[14]
+1a518eb7e716,nom_ss_100C_1v60,hold,(top level),(chip pins),1,2.860475,0,done,port:done
+1a518eb7e716,nom_ss_100C_1v60,hold,datapath,(chip pins),15,3.157568,0,datapath.x[9],port:result[9]
+1a518eb7e716,nom_ss_100C_1v60,setup,datapath,datapath,32,-0.588143,32,datapath.y[6],datapath.x[0]
+1a518eb7e716,nom_ss_100C_1v60,setup,datapath,(top level),1,0.633535,0,datapath.y[6],done
+1a518eb7e716,nom_ss_100C_1v60,setup,datapath,control,1,0.703967,0,datapath.y[6],control.busy
+1a518eb7e716,nom_ss_100C_1v60,setup,datapath,(chip pins),16,1.560062,0,datapath.x[11],port:result[11]
+1a518eb7e716,nom_tt_025C_1v80,hold,datapath,datapath,19,0.333483,0,datapath.y[1],datapath.y[1]
+1a518eb7e716,nom_tt_025C_1v80,hold,control,control,1,0.337432,0,control.busy,control.busy
+1a518eb7e716,nom_tt_025C_1v80,hold,(top level),(top level),1,0.345259,0,done,done
+1a518eb7e716,nom_tt_025C_1v80,hold,control,datapath,13,0.55368,0,control.busy,datapath.y[14]
+1a518eb7e716,nom_tt_025C_1v80,hold,(top level),(chip pins),1,1.984386,0,done,port:done
+1a518eb7e716,nom_tt_025C_1v80,hold,datapath,(chip pins),15,2.153465,0,datapath.x[9],port:result[9]
+1a518eb7e716,nom_tt_025C_1v80,setup,(chip pins),datapath,32,2.021559,0,port:start,datapath.x[0]
+1a518eb7e716,nom_tt_025C_1v80,setup,(chip pins),control,1,2.668012,0,port:start,control.busy
+1a518eb7e716,nom_tt_025C_1v80,setup,(chip pins),(top level),1,2.733185,0,port:start,done
+1a518eb7e716,nom_tt_025C_1v80,setup,datapath,(chip pins),16,3.010382,0,datapath.x[11],port:result[11]
+6fd07dd94993,max_ff_n40C_1v95,hold,(top level),(top level),1,0.117153,0,done,done
+6fd07dd94993,max_ff_n40C_1v95,hold,control,control,1,0.127141,0,control.busy,control.busy
+6fd07dd94993,max_ff_n40C_1v95,hold,datapath,datapath,28,0.243437,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,max_ff_n40C_1v95,hold,control,datapath,4,0.254474,0,control.busy,datapath.y[14]
+6fd07dd94993,max_ff_n40C_1v95,hold,(top level),(chip pins),1,2.448328,0,done,port:done
+6fd07dd94993,max_ff_n40C_1v95,hold,datapath,(chip pins),15,2.572762,0,datapath.x[9],port:result[9]
+6fd07dd94993,max_ff_n40C_1v95,setup,(chip pins),datapath,32,5.694706,0,port:start,datapath.x[0]
+6fd07dd94993,max_ff_n40C_1v95,setup,(chip pins),control,1,6.532627,0,port:start,control.busy
+6fd07dd94993,max_ff_n40C_1v95,setup,(chip pins),(top level),1,6.580746,0,port:start,done
+6fd07dd94993,max_ff_n40C_1v95,setup,datapath,(chip pins),16,6.735541,0,datapath.x[11],port:result[11]
+6fd07dd94993,max_ss_100C_1v60,hold,control,control,1,0.88219,0,control.busy,control.busy
+6fd07dd94993,max_ss_100C_1v60,hold,(top level),(top level),1,0.930967,0,done,done
+6fd07dd94993,max_ss_100C_1v60,hold,control,datapath,4,1.296017,0,control.busy,datapath.y[14]
+6fd07dd94993,max_ss_100C_1v60,hold,datapath,datapath,28,1.303504,0,datapath.y[14],datapath.y[15]
+6fd07dd94993,max_ss_100C_1v60,hold,(top level),(chip pins),1,3.675256,0,done,port:done
+6fd07dd94993,max_ss_100C_1v60,hold,datapath,(chip pins),15,3.977688,0,datapath.x[9],port:result[9]
+6fd07dd94993,max_ss_100C_1v60,setup,datapath,datapath,32,1.027859,0,datapath.y[1],datapath.x[0]
+6fd07dd94993,max_ss_100C_1v60,setup,(chip pins),control,1,4.159323,0,port:start,control.busy
+6fd07dd94993,max_ss_100C_1v60,setup,(chip pins),(top level),1,4.260329,0,port:start,done
+6fd07dd94993,max_ss_100C_1v60,setup,datapath,(chip pins),16,4.73911,0,datapath.x[11],port:result[11]
+6fd07dd94993,max_tt_025C_1v80,hold,control,control,1,0.328641,0,control.busy,control.busy
+6fd07dd94993,max_tt_025C_1v80,hold,(top level),(top level),1,0.345551,0,done,done
+6fd07dd94993,max_tt_025C_1v80,hold,datapath,datapath,28,0.527666,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,max_tt_025C_1v80,hold,control,datapath,4,0.542515,0,control.busy,datapath.y[14]
+6fd07dd94993,max_tt_025C_1v80,hold,(top level),(chip pins),1,2.793427,0,done,port:done
+6fd07dd94993,max_tt_025C_1v80,hold,datapath,(chip pins),15,2.965737,0,datapath.x[9],port:result[9]
+6fd07dd94993,max_tt_025C_1v80,setup,(chip pins),datapath,32,4.57333,0,port:start,datapath.x[0]
+6fd07dd94993,max_tt_025C_1v80,setup,(chip pins),control,1,5.877822,0,port:start,control.busy
+6fd07dd94993,max_tt_025C_1v80,setup,(chip pins),(top level),1,5.936533,0,port:start,done
+6fd07dd94993,max_tt_025C_1v80,setup,datapath,(chip pins),16,6.197416,0,datapath.x[11],port:result[11]
+6fd07dd94993,min_ff_n40C_1v95,hold,(top level),(top level),1,0.114297,0,done,done
+6fd07dd94993,min_ff_n40C_1v95,hold,control,control,1,0.123571,0,control.busy,control.busy
+6fd07dd94993,min_ff_n40C_1v95,hold,datapath,datapath,28,0.236549,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,min_ff_n40C_1v95,hold,control,datapath,4,0.24173,0,control.busy,datapath.y[14]
+6fd07dd94993,min_ff_n40C_1v95,hold,(top level),(chip pins),1,2.435532,0,done,port:done
+6fd07dd94993,min_ff_n40C_1v95,hold,datapath,(chip pins),15,2.557498,0,datapath.x[9],port:result[9]
+6fd07dd94993,min_ff_n40C_1v95,setup,(chip pins),datapath,32,5.792418,0,port:start,datapath.x[0]
+6fd07dd94993,min_ff_n40C_1v95,setup,(chip pins),control,1,6.587066,0,port:start,control.busy
+6fd07dd94993,min_ff_n40C_1v95,setup,(chip pins),(top level),1,6.627873,0,port:start,done
+6fd07dd94993,min_ff_n40C_1v95,setup,datapath,(chip pins),16,6.753768,0,datapath.x[11],port:result[11]
+6fd07dd94993,min_ss_100C_1v60,hold,control,control,1,0.875838,0,control.busy,control.busy
+6fd07dd94993,min_ss_100C_1v60,hold,(top level),(top level),1,0.924677,0,done,done
+6fd07dd94993,min_ss_100C_1v60,hold,control,datapath,4,1.26879,0,control.busy,datapath.y[14]
+6fd07dd94993,min_ss_100C_1v60,hold,datapath,datapath,28,1.284653,0,datapath.y[14],datapath.y[15]
+6fd07dd94993,min_ss_100C_1v60,hold,(top level),(chip pins),1,3.645602,0,done,port:done
+6fd07dd94993,min_ss_100C_1v60,hold,datapath,(chip pins),15,3.942979,0,datapath.x[9],port:result[9]
+6fd07dd94993,min_ss_100C_1v60,setup,datapath,datapath,32,1.225129,0,datapath.y[1],datapath.x[0]
+6fd07dd94993,min_ss_100C_1v60,setup,(chip pins),control,1,4.321488,0,port:start,control.busy
+6fd07dd94993,min_ss_100C_1v60,setup,(chip pins),(top level),1,4.402725,0,port:start,done
+6fd07dd94993,min_ss_100C_1v60,setup,datapath,(chip pins),16,4.780726,0,datapath.x[11],port:result[11]
+6fd07dd94993,min_tt_025C_1v80,hold,control,control,1,0.324082,0,control.busy,control.busy
+6fd07dd94993,min_tt_025C_1v80,hold,(top level),(top level),1,0.341394,0,done,done
+6fd07dd94993,min_tt_025C_1v80,hold,datapath,datapath,28,0.516417,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,min_tt_025C_1v80,hold,control,datapath,4,0.525763,0,control.busy,datapath.y[14]
+6fd07dd94993,min_tt_025C_1v80,hold,(top level),(chip pins),1,2.775594,0,done,port:done
+6fd07dd94993,min_tt_025C_1v80,hold,datapath,(chip pins),15,2.944857,0,datapath.x[9],port:result[9]
+6fd07dd94993,min_tt_025C_1v80,setup,(chip pins),datapath,32,4.727581,0,port:start,datapath.x[0]
+6fd07dd94993,min_tt_025C_1v80,setup,(chip pins),control,1,5.964658,0,port:start,control.busy
+6fd07dd94993,min_tt_025C_1v80,setup,(chip pins),(top level),1,6.01102,0,port:start,done
+6fd07dd94993,min_tt_025C_1v80,setup,datapath,(chip pins),16,6.222535,0,datapath.x[11],port:result[11]
+6fd07dd94993,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.11585,0,done,done
+6fd07dd94993,nom_ff_n40C_1v95,hold,control,control,1,0.125279,0,control.busy,control.busy
+6fd07dd94993,nom_ff_n40C_1v95,hold,datapath,datapath,28,0.239812,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,nom_ff_n40C_1v95,hold,control,datapath,4,0.247965,0,control.busy,datapath.y[14]
+6fd07dd94993,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,2.441338,0,done,port:done
+6fd07dd94993,nom_ff_n40C_1v95,hold,datapath,(chip pins),15,2.564146,0,datapath.x[9],port:result[9]
+6fd07dd94993,nom_ff_n40C_1v95,setup,(chip pins),datapath,32,5.741244,0,port:start,datapath.x[0]
+6fd07dd94993,nom_ff_n40C_1v95,setup,(chip pins),control,1,6.557033,0,port:start,control.busy
+6fd07dd94993,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,6.602322,0,port:start,done
+6fd07dd94993,nom_ff_n40C_1v95,setup,datapath,(chip pins),16,6.745991,0,datapath.x[11],port:result[11]
+6fd07dd94993,nom_ss_100C_1v60,hold,control,control,1,0.878332,0,control.busy,control.busy
+6fd07dd94993,nom_ss_100C_1v60,hold,(top level),(top level),1,0.928199,0,done,done
+6fd07dd94993,nom_ss_100C_1v60,hold,control,datapath,4,1.28232,0,control.busy,datapath.y[14]
+6fd07dd94993,nom_ss_100C_1v60,hold,datapath,datapath,28,1.294208,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,nom_ss_100C_1v60,hold,(top level),(chip pins),1,3.659339,0,done,port:done
+6fd07dd94993,nom_ss_100C_1v60,hold,datapath,(chip pins),15,3.958763,0,datapath.x[9],port:result[9]
+6fd07dd94993,nom_ss_100C_1v60,setup,datapath,datapath,32,1.129708,0,datapath.y[1],datapath.x[0]
+6fd07dd94993,nom_ss_100C_1v60,setup,(chip pins),control,1,4.234604,0,port:start,control.busy
+6fd07dd94993,nom_ss_100C_1v60,setup,(chip pins),(top level),1,4.327994,0,port:start,done
+6fd07dd94993,nom_ss_100C_1v60,setup,datapath,(chip pins),16,4.762074,0,datapath.x[11],port:result[11]
+6fd07dd94993,nom_tt_025C_1v80,hold,control,control,1,0.326317,0,control.busy,control.busy
+6fd07dd94993,nom_tt_025C_1v80,hold,(top level),(top level),1,0.343757,0,done,done
+6fd07dd94993,nom_tt_025C_1v80,hold,datapath,datapath,28,0.521648,0,datapath.y[5],datapath.x[5]
+6fd07dd94993,nom_tt_025C_1v80,hold,control,datapath,4,0.534106,0,control.busy,datapath.y[14]
+6fd07dd94993,nom_tt_025C_1v80,hold,(top level),(chip pins),1,2.783825,0,done,port:done
+6fd07dd94993,nom_tt_025C_1v80,hold,datapath,(chip pins),15,2.954126,0,datapath.x[9],port:result[9]
+6fd07dd94993,nom_tt_025C_1v80,setup,(chip pins),datapath,32,4.647027,0,port:start,datapath.x[0]
+6fd07dd94993,nom_tt_025C_1v80,setup,(chip pins),control,1,5.917382,0,port:start,control.busy
+6fd07dd94993,nom_tt_025C_1v80,setup,(chip pins),(top level),1,5.971411,0,port:start,done
+6fd07dd94993,nom_tt_025C_1v80,setup,datapath,(chip pins),16,6.211577,0,datapath.x[11],port:result[11]
+9a36245a78eb,max_ff_n40C_1v95,hold,(top level),(top level),1,0.112215,0,done,done
+9a36245a78eb,max_ff_n40C_1v95,hold,control,datapath,3,0.237915,0,control.busy,datapath.x[3]
+9a36245a78eb,max_ff_n40C_1v95,hold,datapath,datapath,13,0.238666,0,datapath.y[6],datapath.y[7]
+9a36245a78eb,max_ff_n40C_1v95,hold,datapath,control,1,0.263979,0,datapath.x[0],control.busy
+9a36245a78eb,max_ff_n40C_1v95,hold,(top level),(chip pins),1,2.414596,0,done,port:done
+9a36245a78eb,max_ff_n40C_1v95,hold,datapath,(chip pins),8,2.547827,0,datapath.x[0],port:result[0]
+9a36245a78eb,max_ff_n40C_1v95,setup,(chip pins),datapath,16,6.67225,0,port:start,datapath.x[7]
+9a36245a78eb,max_ff_n40C_1v95,setup,datapath,(chip pins),8,6.783531,0,datapath.y[7],port:result[7]
+9a36245a78eb,max_ff_n40C_1v95,setup,(top level),(chip pins),1,6.967903,0,done,port:done
+9a36245a78eb,max_ff_n40C_1v95,setup,(chip pins),(top level),1,6.992848,0,port:start,done
+9a36245a78eb,max_ff_n40C_1v95,setup,(chip pins),control,1,7.136471,0,port:start,control.busy
+9a36245a78eb,max_ss_100C_1v60,hold,(top level),(top level),1,0.916833,0,done,done
+9a36245a78eb,max_ss_100C_1v60,hold,control,datapath,3,1.268284,0,control.busy,datapath.x[3]
+9a36245a78eb,max_ss_100C_1v60,hold,datapath,datapath,13,1.27549,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,max_ss_100C_1v60,hold,datapath,control,1,1.350579,0,datapath.x[0],control.busy
+9a36245a78eb,max_ss_100C_1v60,hold,(top level),(chip pins),1,3.589611,0,done,port:done
+9a36245a78eb,max_ss_100C_1v60,hold,datapath,(chip pins),8,3.922844,0,datapath.x[0],port:result[0]
+9a36245a78eb,max_ss_100C_1v60,setup,datapath,datapath,16,3.663476,0,datapath.y[1],datapath.y[7]
+9a36245a78eb,max_ss_100C_1v60,setup,datapath,(chip pins),8,4.858212,0,datapath.y[7],port:result[7]
+9a36245a78eb,max_ss_100C_1v60,setup,(chip pins),(top level),1,5.36633,0,port:start,done
+9a36245a78eb,max_ss_100C_1v60,setup,(top level),(chip pins),1,5.611586,0,done,port:done
+9a36245a78eb,max_ss_100C_1v60,setup,datapath,control,1,5.718438,0,datapath.y[4],control.busy
+9a36245a78eb,max_tt_025C_1v80,hold,(top level),(top level),1,0.337261,0,done,done
+9a36245a78eb,max_tt_025C_1v80,hold,control,datapath,3,0.52293,0,control.busy,datapath.x[3]
+9a36245a78eb,max_tt_025C_1v80,hold,datapath,datapath,13,0.549294,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,max_tt_025C_1v80,hold,datapath,control,1,0.555676,0,datapath.x[0],control.busy
+9a36245a78eb,max_tt_025C_1v80,hold,(top level),(chip pins),1,2.744714,0,done,port:done
+9a36245a78eb,max_tt_025C_1v80,hold,datapath,(chip pins),8,2.932889,0,datapath.x[0],port:result[0]
+9a36245a78eb,max_tt_025C_1v80,setup,(chip pins),datapath,16,6.070065,0,port:start,datapath.x[7]
+9a36245a78eb,max_tt_025C_1v80,setup,datapath,(chip pins),8,6.266156,0,datapath.y[7],port:result[7]
+9a36245a78eb,max_tt_025C_1v80,setup,(chip pins),(top level),1,6.562214,0,port:start,done
+9a36245a78eb,max_tt_025C_1v80,setup,(top level),(chip pins),1,6.59027,0,done,port:done
+9a36245a78eb,max_tt_025C_1v80,setup,(chip pins),control,1,6.782651,0,port:start,control.busy
+9a36245a78eb,min_ff_n40C_1v95,hold,(top level),(top level),1,0.110136,0,done,done
+9a36245a78eb,min_ff_n40C_1v95,hold,datapath,datapath,13,0.229333,0,datapath.y[6],datapath.y[7]
+9a36245a78eb,min_ff_n40C_1v95,hold,control,datapath,3,0.229599,0,control.busy,datapath.x[3]
+9a36245a78eb,min_ff_n40C_1v95,hold,datapath,control,1,0.254412,0,datapath.x[0],control.busy
+9a36245a78eb,min_ff_n40C_1v95,hold,(top level),(chip pins),1,2.404809,0,done,port:done
+9a36245a78eb,min_ff_n40C_1v95,hold,datapath,(chip pins),8,2.535038,0,datapath.x[6],port:result[6]
+9a36245a78eb,min_ff_n40C_1v95,setup,(chip pins),datapath,16,6.711494,0,port:start,datapath.x[7]
+9a36245a78eb,min_ff_n40C_1v95,setup,datapath,(chip pins),8,6.797498,0,datapath.y[7],port:result[7]
+9a36245a78eb,min_ff_n40C_1v95,setup,(top level),(chip pins),1,6.979349,0,done,port:done
+9a36245a78eb,min_ff_n40C_1v95,setup,(chip pins),(top level),1,7.013841,0,port:start,done
+9a36245a78eb,min_ff_n40C_1v95,setup,(chip pins),control,1,7.156044,0,port:start,control.busy
+9a36245a78eb,min_ss_100C_1v60,hold,(top level),(top level),1,0.911687,0,done,done
+9a36245a78eb,min_ss_100C_1v60,hold,control,datapath,3,1.246255,0,control.busy,datapath.x[3]
+9a36245a78eb,min_ss_100C_1v60,hold,datapath,datapath,13,1.261016,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,min_ss_100C_1v60,hold,datapath,control,1,1.326404,0,datapath.x[0],control.busy
+9a36245a78eb,min_ss_100C_1v60,hold,(top level),(chip pins),1,3.567984,0,done,port:done
+9a36245a78eb,min_ss_100C_1v60,hold,datapath,(chip pins),8,3.892788,0,datapath.x[6],port:result[6]
+9a36245a78eb,min_ss_100C_1v60,setup,datapath,datapath,15,3.708734,0,datapath.y[1],datapath.y[7]
+9a36245a78eb,min_ss_100C_1v60,setup,(chip pins),datapath,1,4.257556,0,port:start,datapath.x[5]
+9a36245a78eb,min_ss_100C_1v60,setup,datapath,(chip pins),8,4.890828,0,datapath.y[7],port:result[7]
+9a36245a78eb,min_ss_100C_1v60,setup,(chip pins),(top level),1,5.419601,0,port:start,done
+9a36245a78eb,min_ss_100C_1v60,setup,(top level),(chip pins),1,5.63649,0,done,port:done
+9a36245a78eb,min_ss_100C_1v60,setup,datapath,control,1,5.760595,0,datapath.y[4],control.busy
+9a36245a78eb,min_tt_025C_1v80,hold,(top level),(top level),1,0.334599,0,done,done
+9a36245a78eb,min_tt_025C_1v80,hold,control,datapath,3,0.510469,0,control.busy,datapath.x[3]
+9a36245a78eb,min_tt_025C_1v80,hold,datapath,datapath,13,0.540354,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,min_tt_025C_1v80,hold,datapath,control,1,0.54195,0,datapath.x[0],control.busy
+9a36245a78eb,min_tt_025C_1v80,hold,(top level),(chip pins),1,2.731783,0,done,port:done
+9a36245a78eb,min_tt_025C_1v80,hold,datapath,(chip pins),8,2.914516,0,datapath.x[6],port:result[6]
+9a36245a78eb,min_tt_025C_1v80,setup,(chip pins),datapath,16,6.126137,0,port:start,datapath.x[7]
+9a36245a78eb,min_tt_025C_1v80,setup,datapath,(chip pins),8,6.28569,0,datapath.y[7],port:result[7]
+9a36245a78eb,min_tt_025C_1v80,setup,(chip pins),(top level),1,6.59391,0,port:start,done
+9a36245a78eb,min_tt_025C_1v80,setup,(top level),(chip pins),1,6.605404,0,done,port:done
+9a36245a78eb,min_tt_025C_1v80,setup,(chip pins),control,1,6.812329,0,port:start,control.busy
+9a36245a78eb,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.11103,0,done,done
+9a36245a78eb,nom_ff_n40C_1v95,hold,control,datapath,3,0.234055,0,control.busy,datapath.x[3]
+9a36245a78eb,nom_ff_n40C_1v95,hold,datapath,datapath,13,0.234245,0,datapath.y[6],datapath.y[7]
+9a36245a78eb,nom_ff_n40C_1v95,hold,datapath,control,1,0.259251,0,datapath.x[0],control.busy
+9a36245a78eb,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,2.408967,0,done,port:done
+9a36245a78eb,nom_ff_n40C_1v95,hold,datapath,(chip pins),8,2.541489,0,datapath.x[0],port:result[0]
+9a36245a78eb,nom_ff_n40C_1v95,setup,(chip pins),datapath,16,6.691258,0,port:start,datapath.x[7]
+9a36245a78eb,nom_ff_n40C_1v95,setup,datapath,(chip pins),8,6.791233,0,datapath.y[7],port:result[7]
+9a36245a78eb,nom_ff_n40C_1v95,setup,(top level),(chip pins),1,6.974352,0,done,port:done
+9a36245a78eb,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,7.002741,0,port:start,done
+9a36245a78eb,nom_ff_n40C_1v95,setup,(chip pins),control,1,7.145949,0,port:start,control.busy
+9a36245a78eb,nom_ss_100C_1v60,hold,(top level),(top level),1,0.914305,0,done,done
+9a36245a78eb,nom_ss_100C_1v60,hold,control,datapath,3,1.25772,0,control.busy,datapath.x[3]
+9a36245a78eb,nom_ss_100C_1v60,hold,datapath,datapath,13,1.268525,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,nom_ss_100C_1v60,hold,datapath,control,1,1.33876,0,datapath.x[0],control.busy
+9a36245a78eb,nom_ss_100C_1v60,hold,(top level),(chip pins),1,3.577843,0,done,port:done
+9a36245a78eb,nom_ss_100C_1v60,hold,datapath,(chip pins),8,3.908998,0,datapath.x[6],port:result[6]
+9a36245a78eb,nom_ss_100C_1v60,setup,datapath,datapath,15,3.687093,0,datapath.y[1],datapath.y[7]
+9a36245a78eb,nom_ss_100C_1v60,setup,(chip pins),datapath,1,4.240599,0,port:start,datapath.x[5]
+9a36245a78eb,nom_ss_100C_1v60,setup,datapath,(chip pins),8,4.87572,0,datapath.y[7],port:result[7]
+9a36245a78eb,nom_ss_100C_1v60,setup,(chip pins),(top level),1,5.39008,0,port:start,done
+9a36245a78eb,nom_ss_100C_1v60,setup,(top level),(chip pins),1,5.625037,0,done,port:done
+9a36245a78eb,nom_ss_100C_1v60,setup,datapath,control,1,5.740841,0,datapath.y[4],control.busy
+9a36245a78eb,nom_tt_025C_1v80,hold,(top level),(top level),1,0.335842,0,done,done
+9a36245a78eb,nom_tt_025C_1v80,hold,control,datapath,3,0.517113,0,control.busy,datapath.x[3]
+9a36245a78eb,nom_tt_025C_1v80,hold,datapath,datapath,13,0.545636,0,datapath.y[0],datapath.x[1]
+9a36245a78eb,nom_tt_025C_1v80,hold,datapath,control,1,0.549012,0,datapath.x[0],control.busy
+9a36245a78eb,nom_tt_025C_1v80,hold,(top level),(chip pins),1,2.737466,0,done,port:done
+9a36245a78eb,nom_tt_025C_1v80,hold,datapath,(chip pins),8,2.924069,0,datapath.x[6],port:result[6]
+9a36245a78eb,nom_tt_025C_1v80,setup,(chip pins),datapath,16,6.096742,0,port:start,datapath.x[7]
+9a36245a78eb,nom_tt_025C_1v80,setup,datapath,(chip pins),8,6.276772,0,datapath.y[7],port:result[7]
+9a36245a78eb,nom_tt_025C_1v80,setup,(chip pins),(top level),1,6.576724,0,port:start,done
+9a36245a78eb,nom_tt_025C_1v80,setup,(top level),(chip pins),1,6.598648,0,done,port:done
+9a36245a78eb,nom_tt_025C_1v80,setup,(chip pins),control,1,6.796264,0,port:start,control.busy
+9e5f3d03807c,max_ff_n40C_1v95,hold,(top level),(top level),1,0.117971,0,done,done
+9e5f3d03807c,max_ff_n40C_1v95,hold,datapath,datapath,20,0.119745,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,max_ff_n40C_1v95,hold,control,control,1,0.12547,0,control.busy,control.busy
+9e5f3d03807c,max_ff_n40C_1v95,hold,control,datapath,12,0.268394,0,control.busy,datapath.y[14]
+9e5f3d03807c,max_ff_n40C_1v95,hold,(top level),(chip pins),1,1.247824,0,done,port:done
+9e5f3d03807c,max_ff_n40C_1v95,hold,datapath,(chip pins),15,1.336657,0,datapath.y[4],port:result[4]
+9e5f3d03807c,max_ff_n40C_1v95,setup,(chip pins),datapath,32,1.309148,0,port:start,datapath.x[10]
+9e5f3d03807c,max_ff_n40C_1v95,setup,(chip pins),control,1,1.722712,0,port:start,control.busy
+9e5f3d03807c,max_ff_n40C_1v95,setup,(chip pins),(top level),1,1.753723,0,port:start,done
+9e5f3d03807c,max_ff_n40C_1v95,setup,datapath,(chip pins),16,1.935022,0,datapath.x[6],port:result[6]
+9e5f3d03807c,max_ss_100C_1v60,hold,(chip pins),control,1,0.585097,0,port:rst,control.busy
+9e5f3d03807c,max_ss_100C_1v60,hold,(chip pins),(top level),1,0.592408,0,port:rst,done
+9e5f3d03807c,max_ss_100C_1v60,hold,(chip pins),datapath,32,0.829877,0,port:b[7],datapath.y[7]
+9e5f3d03807c,max_ss_100C_1v60,hold,(top level),(chip pins),1,2.473629,0,done,port:done
+9e5f3d03807c,max_ss_100C_1v60,hold,datapath,(chip pins),15,2.629462,0,datapath.y[4],port:result[4]
+9e5f3d03807c,max_ss_100C_1v60,setup,datapath,datapath,32,-2.619227,32,datapath.y[2],datapath.y[5]
+9e5f3d03807c,max_ss_100C_1v60,setup,datapath,(top level),1,-0.762862,1,datapath.x[4],done
+9e5f3d03807c,max_ss_100C_1v60,setup,(chip pins),control,1,-0.721252,1,port:start,control.busy
+9e5f3d03807c,max_ss_100C_1v60,setup,datapath,(chip pins),16,-0.05456,6,datapath.x[6],port:result[6]
+9e5f3d03807c,max_tt_025C_1v80,hold,control,control,1,0.32541,0,control.busy,control.busy
+9e5f3d03807c,max_tt_025C_1v80,hold,datapath,datapath,14,0.32632,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,max_tt_025C_1v80,hold,(top level),(top level),1,0.346874,0,done,done
+9e5f3d03807c,max_tt_025C_1v80,hold,control,datapath,13,0.561941,0,control.busy,datapath.y[14]
+9e5f3d03807c,max_tt_025C_1v80,hold,(chip pins),datapath,5,0.642003,0,port:a[11],datapath.x[11]
+9e5f3d03807c,max_tt_025C_1v80,hold,(top level),(chip pins),1,1.592524,0,done,port:done
+9e5f3d03807c,max_tt_025C_1v80,hold,datapath,(chip pins),15,1.701591,0,datapath.y[4],port:result[4]
+9e5f3d03807c,max_tt_025C_1v80,setup,datapath,datapath,26,0.40678,0,datapath.y[2],datapath.x[8]
+9e5f3d03807c,max_tt_025C_1v80,setup,(chip pins),datapath,6,0.414601,0,port:start,datapath.x[5]
+9e5f3d03807c,max_tt_025C_1v80,setup,(chip pins),control,1,1.048748,0,port:start,control.busy
+9e5f3d03807c,max_tt_025C_1v80,setup,(chip pins),(top level),1,1.09383,0,port:start,done
+9e5f3d03807c,max_tt_025C_1v80,setup,datapath,(chip pins),16,1.395777,0,datapath.x[6],port:result[6]
+9e5f3d03807c,min_ff_n40C_1v95,hold,datapath,datapath,20,0.113065,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,min_ff_n40C_1v95,hold,(top level),(top level),1,0.115037,0,done,done
+9e5f3d03807c,min_ff_n40C_1v95,hold,control,control,1,0.121984,0,control.busy,control.busy
+9e5f3d03807c,min_ff_n40C_1v95,hold,control,datapath,12,0.255406,0,control.busy,datapath.y[14]
+9e5f3d03807c,min_ff_n40C_1v95,hold,(top level),(chip pins),1,1.235531,0,done,port:done
+9e5f3d03807c,min_ff_n40C_1v95,hold,datapath,(chip pins),15,1.317905,0,datapath.y[4],port:result[4]
+9e5f3d03807c,min_ff_n40C_1v95,setup,(chip pins),datapath,32,1.374861,0,port:start,datapath.x[8]
+9e5f3d03807c,min_ff_n40C_1v95,setup,(chip pins),control,1,1.779194,0,port:start,control.busy
+9e5f3d03807c,min_ff_n40C_1v95,setup,(chip pins),(top level),1,1.803806,0,port:start,done
+9e5f3d03807c,min_ff_n40C_1v95,setup,datapath,(chip pins),16,1.950747,0,datapath.x[6],port:result[6]
+9e5f3d03807c,min_ss_100C_1v60,hold,(chip pins),control,1,0.605068,0,port:rst,control.busy
+9e5f3d03807c,min_ss_100C_1v60,hold,(chip pins),(top level),1,0.610324,0,port:rst,done
+9e5f3d03807c,min_ss_100C_1v60,hold,(chip pins),datapath,32,0.850657,0,port:b[7],datapath.y[7]
+9e5f3d03807c,min_ss_100C_1v60,hold,(top level),(chip pins),1,2.44566,0,done,port:done
+9e5f3d03807c,min_ss_100C_1v60,hold,datapath,(chip pins),15,2.585332,0,datapath.y[4],port:result[4]
+9e5f3d03807c,min_ss_100C_1v60,setup,datapath,datapath,32,-2.553376,32,datapath.y[2],datapath.y[5]
+9e5f3d03807c,min_ss_100C_1v60,setup,datapath,(top level),1,-0.72648,1,datapath.x[4],done
+9e5f3d03807c,min_ss_100C_1v60,setup,datapath,control,1,-0.669258,1,datapath.x[4],control.busy
+9e5f3d03807c,min_ss_100C_1v60,setup,datapath,(chip pins),16,-0.016533,4,datapath.x[6],port:result[6]
+9e5f3d03807c,min_tt_025C_1v80,hold,datapath,datapath,16,0.317043,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,min_tt_025C_1v80,hold,control,control,1,0.320948,0,control.busy,control.busy
+9e5f3d03807c,min_tt_025C_1v80,hold,(top level),(top level),1,0.342661,0,done,done
+9e5f3d03807c,min_tt_025C_1v80,hold,control,datapath,13,0.544878,0,control.busy,datapath.y[14]
+9e5f3d03807c,min_tt_025C_1v80,hold,(chip pins),datapath,3,0.660611,0,port:a[10],datapath.x[10]
+9e5f3d03807c,min_tt_025C_1v80,hold,(top level),(chip pins),1,1.575579,0,done,port:done
+9e5f3d03807c,min_tt_025C_1v80,hold,datapath,(chip pins),15,1.675499,0,datapath.y[4],port:result[4]
+9e5f3d03807c,min_tt_025C_1v80,setup,datapath,datapath,32,0.449735,0,datapath.y[2],datapath.x[8]
+9e5f3d03807c,min_tt_025C_1v80,setup,(chip pins),control,1,1.13891,0,port:start,control.busy
+9e5f3d03807c,min_tt_025C_1v80,setup,(chip pins),(top level),1,1.173712,0,port:start,done
+9e5f3d03807c,min_tt_025C_1v80,setup,datapath,(chip pins),16,1.418132,0,datapath.x[6],port:result[6]
+9e5f3d03807c,nom_ff_n40C_1v95,hold,datapath,datapath,20,0.116393,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.116709,0,done,done
+9e5f3d03807c,nom_ff_n40C_1v95,hold,control,control,1,0.123556,0,control.busy,control.busy
+9e5f3d03807c,nom_ff_n40C_1v95,hold,control,datapath,12,0.261067,0,control.busy,datapath.y[14]
+9e5f3d03807c,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,1.24129,0,done,port:done
+9e5f3d03807c,nom_ff_n40C_1v95,hold,datapath,(chip pins),15,1.326285,0,datapath.y[4],port:result[4]
+9e5f3d03807c,nom_ff_n40C_1v95,setup,(chip pins),datapath,32,1.339801,0,port:start,datapath.x[8]
+9e5f3d03807c,nom_ff_n40C_1v95,setup,(chip pins),control,1,1.748122,0,port:start,control.busy
+9e5f3d03807c,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,1.776369,0,port:start,done
+9e5f3d03807c,nom_ff_n40C_1v95,setup,datapath,(chip pins),16,1.942995,0,datapath.x[6],port:result[6]
+9e5f3d03807c,nom_ss_100C_1v60,hold,(chip pins),control,1,0.597524,0,port:rst,control.busy
+9e5f3d03807c,nom_ss_100C_1v60,hold,(chip pins),(top level),1,0.603577,0,port:rst,done
+9e5f3d03807c,nom_ss_100C_1v60,hold,(chip pins),datapath,32,0.841573,0,port:b[7],datapath.y[7]
+9e5f3d03807c,nom_ss_100C_1v60,hold,(top level),(chip pins),1,2.459241,0,done,port:done
+9e5f3d03807c,nom_ss_100C_1v60,hold,datapath,(chip pins),15,2.605293,0,datapath.y[4],port:result[4]
+9e5f3d03807c,nom_ss_100C_1v60,setup,datapath,datapath,32,-2.583421,32,datapath.y[2],datapath.y[5]
+9e5f3d03807c,nom_ss_100C_1v60,setup,datapath,(top level),1,-0.742132,1,datapath.x[4],done
+9e5f3d03807c,nom_ss_100C_1v60,setup,datapath,control,1,-0.684274,1,datapath.x[4],control.busy
+9e5f3d03807c,nom_ss_100C_1v60,setup,datapath,(chip pins),16,-0.036012,5,datapath.x[6],port:result[6]
+9e5f3d03807c,nom_tt_025C_1v80,hold,datapath,datapath,14,0.321605,0,datapath.y[11],datapath.y[11]
+9e5f3d03807c,nom_tt_025C_1v80,hold,control,control,1,0.322983,0,control.busy,control.busy
+9e5f3d03807c,nom_tt_025C_1v80,hold,(top level),(top level),1,0.345194,0,done,done
+9e5f3d03807c,nom_tt_025C_1v80,hold,control,datapath,13,0.552404,0,control.busy,datapath.y[14]
+9e5f3d03807c,nom_tt_025C_1v80,hold,(chip pins),datapath,5,0.649906,0,port:a[11],datapath.x[11]
+9e5f3d03807c,nom_tt_025C_1v80,hold,(top level),(chip pins),1,1.583715,0,done,port:done
+9e5f3d03807c,nom_tt_025C_1v80,hold,datapath,(chip pins),15,1.687127,0,datapath.y[4],port:result[4]
+9e5f3d03807c,nom_tt_025C_1v80,setup,datapath,datapath,32,0.42854,0,datapath.y[2],datapath.x[8]
+9e5f3d03807c,nom_tt_025C_1v80,setup,(chip pins),control,1,1.088699,0,port:start,control.busy
+9e5f3d03807c,nom_tt_025C_1v80,setup,(chip pins),(top level),1,1.130601,0,port:start,done
+9e5f3d03807c,nom_tt_025C_1v80,setup,datapath,(chip pins),16,1.406865,0,datapath.x[6],port:result[6]
+ce6d9727f44f,max_ff_n40C_1v95,hold,(top level),(top level),1,0.115768,0,done,done
+ce6d9727f44f,max_ff_n40C_1v95,hold,datapath,datapath,14,0.117566,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,max_ff_n40C_1v95,hold,control,datapath,2,0.259268,0,control.busy,datapath.x[4]
+ce6d9727f44f,max_ff_n40C_1v95,hold,datapath,control,1,0.264744,0,datapath.x[0],control.busy
+ce6d9727f44f,max_ff_n40C_1v95,hold,(top level),(chip pins),1,1.214398,0,done,port:done
+ce6d9727f44f,max_ff_n40C_1v95,hold,datapath,(chip pins),8,1.301993,0,datapath.x[1],port:result[1]
+ce6d9727f44f,max_ff_n40C_1v95,setup,(chip pins),datapath,12,1.92366,0,port:start,datapath.x[1]
+ce6d9727f44f,max_ff_n40C_1v95,setup,datapath,(chip pins),8,1.973006,0,datapath.y[2],port:result[2]
+ce6d9727f44f,max_ff_n40C_1v95,setup,datapath,datapath,4,1.995112,0,datapath.y[1],datapath.y[4]
+ce6d9727f44f,max_ff_n40C_1v95,setup,(chip pins),(top level),1,2.164289,0,port:start,done
+ce6d9727f44f,max_ff_n40C_1v95,setup,(top level),(chip pins),1,2.168158,0,done,port:done
+ce6d9727f44f,max_ff_n40C_1v95,setup,(chip pins),control,1,2.314676,0,port:start,control.busy
+ce6d9727f44f,max_ss_100C_1v60,hold,(chip pins),control,1,0.662073,0,port:rst,control.busy
+ce6d9727f44f,max_ss_100C_1v60,hold,(chip pins),(top level),1,0.679145,0,port:rst,done
+ce6d9727f44f,max_ss_100C_1v60,hold,(chip pins),datapath,13,0.873138,0,port:a[5],datapath.x[5]
+ce6d9727f44f,max_ss_100C_1v60,hold,datapath,datapath,3,0.899961,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,max_ss_100C_1v60,hold,(top level),(chip pins),1,2.388866,0,done,port:done
+ce6d9727f44f,max_ss_100C_1v60,hold,datapath,(chip pins),8,2.551898,0,datapath.x[1],port:result[1]
+ce6d9727f44f,max_ss_100C_1v60,setup,datapath,datapath,16,-1.572799,16,datapath.y[1],datapath.x[7]
+ce6d9727f44f,max_ss_100C_1v60,setup,datapath,(top level),1,-0.512341,1,datapath.y[1],done
+ce6d9727f44f,max_ss_100C_1v60,setup,datapath,control,1,-0.27056,1,datapath.y[1],control.busy
+ce6d9727f44f,max_ss_100C_1v60,setup,datapath,(chip pins),8,0.03941,0,datapath.y[2],port:result[2]
+ce6d9727f44f,max_ss_100C_1v60,setup,(top level),(chip pins),1,0.812667,0,done,port:done
+ce6d9727f44f,max_tt_025C_1v80,hold,datapath,datapath,13,0.32203,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,max_tt_025C_1v80,hold,(top level),(top level),1,0.343304,0,done,done
+ce6d9727f44f,max_tt_025C_1v80,hold,control,datapath,2,0.551051,0,control.busy,datapath.x[4]
+ce6d9727f44f,max_tt_025C_1v80,hold,datapath,control,1,0.55274,0,datapath.x[0],control.busy
+ce6d9727f44f,max_tt_025C_1v80,hold,(chip pins),datapath,1,0.651985,0,port:a[5],datapath.x[5]
+ce6d9727f44f,max_tt_025C_1v80,hold,(top level),(chip pins),1,1.544486,0,done,port:done
+ce6d9727f44f,max_tt_025C_1v80,hold,datapath,(chip pins),8,1.656533,0,datapath.x[1],port:result[1]
+ce6d9727f44f,max_tt_025C_1v80,setup,datapath,datapath,16,0.959337,0,datapath.y[1],datapath.x[7]
+ce6d9727f44f,max_tt_025C_1v80,setup,datapath,(chip pins),8,1.451369,0,datapath.y[2],port:result[2]
+ce6d9727f44f,max_tt_025C_1v80,setup,(chip pins),(top level),1,1.716951,0,port:start,done
+ce6d9727f44f,max_tt_025C_1v80,setup,(top level),(chip pins),1,1.790701,0,done,port:done
+ce6d9727f44f,max_tt_025C_1v80,setup,datapath,control,1,1.855262,0,datapath.y[1],control.busy
+ce6d9727f44f,min_ff_n40C_1v95,hold,(top level),(top level),1,0.113101,0,done,done
+ce6d9727f44f,min_ff_n40C_1v95,hold,datapath,datapath,14,0.114244,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,min_ff_n40C_1v95,hold,control,datapath,2,0.249879,0,control.busy,datapath.x[4]
+ce6d9727f44f,min_ff_n40C_1v95,hold,datapath,control,1,0.255904,0,datapath.x[0],control.busy
+ce6d9727f44f,min_ff_n40C_1v95,hold,(top level),(chip pins),1,1.20482,0,done,port:done
+ce6d9727f44f,min_ff_n40C_1v95,hold,datapath,(chip pins),8,1.289396,0,datapath.x[1],port:result[1]
+ce6d9727f44f,min_ff_n40C_1v95,setup,(chip pins),datapath,11,1.955593,0,port:start,datapath.x[1]
+ce6d9727f44f,min_ff_n40C_1v95,setup,datapath,(chip pins),8,1.987497,0,datapath.y[2],port:result[2]
+ce6d9727f44f,min_ff_n40C_1v95,setup,datapath,datapath,5,2.014397,0,datapath.y[1],datapath.y[4]
+ce6d9727f44f,min_ff_n40C_1v95,setup,(top level),(chip pins),1,2.179437,0,done,port:done
+ce6d9727f44f,min_ff_n40C_1v95,setup,(chip pins),(top level),1,2.187423,0,port:start,done
+ce6d9727f44f,min_ff_n40C_1v95,setup,(chip pins),control,1,2.335681,0,port:start,control.busy
+ce6d9727f44f,min_ss_100C_1v60,hold,(chip pins),control,1,0.673581,0,port:rst,control.busy
+ce6d9727f44f,min_ss_100C_1v60,hold,(chip pins),(top level),1,0.688719,0,port:rst,done
+ce6d9727f44f,min_ss_100C_1v60,hold,(chip pins),datapath,12,0.886128,0,port:a[5],datapath.x[5]
+ce6d9727f44f,min_ss_100C_1v60,hold,datapath,datapath,4,0.890226,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,min_ss_100C_1v60,hold,(top level),(chip pins),1,2.367821,0,done,port:done
+ce6d9727f44f,min_ss_100C_1v60,hold,datapath,(chip pins),8,2.521336,0,datapath.x[1],port:result[1]
+ce6d9727f44f,min_ss_100C_1v60,setup,datapath,datapath,16,-1.529784,16,datapath.y[1],datapath.x[7]
+ce6d9727f44f,min_ss_100C_1v60,setup,datapath,(top level),1,-0.486298,1,datapath.y[1],done
+ce6d9727f44f,min_ss_100C_1v60,setup,datapath,control,1,-0.244851,1,datapath.y[1],control.busy
+ce6d9727f44f,min_ss_100C_1v60,setup,datapath,(chip pins),8,0.07147,0,datapath.y[2],port:result[2]
+ce6d9727f44f,min_ss_100C_1v60,setup,(top level),(chip pins),1,0.836868,0,done,port:done
+ce6d9727f44f,min_tt_025C_1v80,hold,datapath,datapath,14,0.316995,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,min_tt_025C_1v80,hold,(top level),(top level),1,0.339544,0,done,done
+ce6d9727f44f,min_tt_025C_1v80,hold,control,datapath,2,0.537804,0,control.busy,datapath.x[4]
+ce6d9727f44f,min_tt_025C_1v80,hold,datapath,control,1,0.540577,0,datapath.x[0],control.busy
+ce6d9727f44f,min_tt_025C_1v80,hold,(top level),(chip pins),1,1.531794,0,done,port:done
+ce6d9727f44f,min_tt_025C_1v80,hold,datapath,(chip pins),8,1.637515,0,datapath.x[1],port:result[1]
+ce6d9727f44f,min_tt_025C_1v80,setup,datapath,datapath,16,0.985513,0,datapath.y[1],datapath.x[7]
+ce6d9727f44f,min_tt_025C_1v80,setup,datapath,(chip pins),8,1.470927,0,datapath.y[2],port:result[2]
+ce6d9727f44f,min_tt_025C_1v80,setup,(chip pins),(top level),1,1.752386,0,port:start,done
+ce6d9727f44f,min_tt_025C_1v80,setup,(top level),(chip pins),1,1.805529,0,done,port:done
+ce6d9727f44f,min_tt_025C_1v80,setup,datapath,control,1,1.871208,0,datapath.y[1],control.busy
+ce6d9727f44f,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.114365,0,done,done
+ce6d9727f44f,nom_ff_n40C_1v95,hold,datapath,datapath,14,0.116049,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,nom_ff_n40C_1v95,hold,control,datapath,2,0.254596,0,control.busy,datapath.x[4]
+ce6d9727f44f,nom_ff_n40C_1v95,hold,datapath,control,1,0.259765,0,datapath.x[0],control.busy
+ce6d9727f44f,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,1.208955,0,done,port:done
+ce6d9727f44f,nom_ff_n40C_1v95,hold,datapath,(chip pins),8,1.29467,0,datapath.x[1],port:result[1]
+ce6d9727f44f,nom_ff_n40C_1v95,setup,(chip pins),datapath,12,1.939203,0,port:start,datapath.x[1]
+ce6d9727f44f,nom_ff_n40C_1v95,setup,datapath,(chip pins),8,1.981397,0,datapath.y[2],port:result[2]
+ce6d9727f44f,nom_ff_n40C_1v95,setup,datapath,datapath,4,2.006342,0,datapath.y[1],datapath.y[4]
+ce6d9727f44f,nom_ff_n40C_1v95,setup,(top level),(chip pins),1,2.174473,0,done,port:done
+ce6d9727f44f,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,2.175978,0,port:start,done
+ce6d9727f44f,nom_ff_n40C_1v95,setup,(chip pins),control,1,2.325306,0,port:start,control.busy
+ce6d9727f44f,nom_ss_100C_1v60,hold,(chip pins),control,1,0.66926,0,port:rst,control.busy
+ce6d9727f44f,nom_ss_100C_1v60,hold,(chip pins),(top level),1,0.685416,0,port:rst,done
+ce6d9727f44f,nom_ss_100C_1v60,hold,(chip pins),datapath,13,0.881019,0,port:a[5],datapath.x[5]
+ce6d9727f44f,nom_ss_100C_1v60,hold,datapath,datapath,3,0.895052,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,nom_ss_100C_1v60,hold,(top level),(chip pins),1,2.377409,0,done,port:done
+ce6d9727f44f,nom_ss_100C_1v60,hold,datapath,(chip pins),8,2.535249,0,datapath.x[1],port:result[1]
+ce6d9727f44f,nom_ss_100C_1v60,setup,datapath,datapath,16,-1.550677,16,datapath.y[1],datapath.x[7]
+ce6d9727f44f,nom_ss_100C_1v60,setup,datapath,(top level),1,-0.498045,1,datapath.y[1],done
+ce6d9727f44f,nom_ss_100C_1v60,setup,datapath,control,1,-0.256241,1,datapath.y[1],control.busy
+ce6d9727f44f,nom_ss_100C_1v60,setup,datapath,(chip pins),8,0.057417,0,datapath.y[2],port:result[2]
+ce6d9727f44f,nom_ss_100C_1v60,setup,(top level),(chip pins),1,0.825725,0,done,port:done
+ce6d9727f44f,nom_tt_025C_1v80,hold,datapath,datapath,13,0.319566,0,datapath.x[1],datapath.x[1]
+ce6d9727f44f,nom_tt_025C_1v80,hold,(top level),(top level),1,0.341387,0,done,done
+ce6d9727f44f,nom_tt_025C_1v80,hold,control,datapath,2,0.54463,0,control.busy,datapath.x[4]
+ce6d9727f44f,nom_tt_025C_1v80,hold,datapath,control,1,0.546002,0,datapath.x[0],control.busy
+ce6d9727f44f,nom_tt_025C_1v80,hold,(chip pins),datapath,1,0.656891,0,port:a[5],datapath.x[5]
+ce6d9727f44f,nom_tt_025C_1v80,hold,(top level),(chip pins),1,1.537356,0,done,port:done
+ce6d9727f44f,nom_tt_025C_1v80,hold,datapath,(chip pins),8,1.645927,0,datapath.x[1],port:result[1]
+ce6d9727f44f,nom_tt_025C_1v80,setup,datapath,datapath,16,0.973837,0,datapath.y[1],datapath.x[7]
+ce6d9727f44f,nom_tt_025C_1v80,setup,datapath,(chip pins),8,1.462585,0,datapath.y[2],port:result[2]
+ce6d9727f44f,nom_tt_025C_1v80,setup,(chip pins),(top level),1,1.734384,0,port:start,done
+ce6d9727f44f,nom_tt_025C_1v80,setup,(top level),(chip pins),1,1.798916,0,done,port:done
+ce6d9727f44f,nom_tt_025C_1v80,setup,datapath,control,1,1.863659,0,datapath.y[1],control.busy
+db3ab72aa30d,max_ff_n40C_1v95,hold,(top level),(top level),1,0.112708,0,done,done
+db3ab72aa30d,max_ff_n40C_1v95,hold,datapath,datapath,13,0.116631,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,max_ff_n40C_1v95,hold,control,datapath,3,0.234028,0,control.busy,datapath.x[3]
+db3ab72aa30d,max_ff_n40C_1v95,hold,datapath,control,1,0.267738,0,datapath.x[0],control.busy
+db3ab72aa30d,max_ff_n40C_1v95,hold,(top level),(chip pins),1,1.615806,0,done,port:done
+db3ab72aa30d,max_ff_n40C_1v95,hold,datapath,(chip pins),8,1.747449,0,datapath.x[0],port:result[0]
+db3ab72aa30d,max_ff_n40C_1v95,setup,(chip pins),datapath,16,3.476283,0,port:start,datapath.x[7]
+db3ab72aa30d,max_ff_n40C_1v95,setup,datapath,(chip pins),8,3.525034,0,datapath.y[1],port:result[1]
+db3ab72aa30d,max_ff_n40C_1v95,setup,(top level),(chip pins),1,3.766568,0,done,port:done
+db3ab72aa30d,max_ff_n40C_1v95,setup,(chip pins),(top level),1,3.794471,0,port:start,done
+db3ab72aa30d,max_ff_n40C_1v95,setup,(chip pins),control,1,3.938177,0,port:start,control.busy
+db3ab72aa30d,max_ss_100C_1v60,hold,datapath,datapath,3,0.897666,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,max_ss_100C_1v60,hold,(top level),(top level),1,0.917894,0,done,done
+db3ab72aa30d,max_ss_100C_1v60,hold,(chip pins),control,1,1.063386,0,port:rst,control.busy
+db3ab72aa30d,max_ss_100C_1v60,hold,control,datapath,3,1.25704,0,control.busy,datapath.x[3]
+db3ab72aa30d,max_ss_100C_1v60,hold,(chip pins),datapath,10,1.274315,0,port:a[5],datapath.x[5]
+db3ab72aa30d,max_ss_100C_1v60,hold,(top level),(chip pins),1,2.791891,0,done,port:done
+db3ab72aa30d,max_ss_100C_1v60,hold,datapath,(chip pins),8,3.120435,0,datapath.x[0],port:result[0]
+db3ab72aa30d,max_ss_100C_1v60,setup,datapath,datapath,16,-0.030609,1,datapath.x[0],datapath.y[7]
+db3ab72aa30d,max_ss_100C_1v60,setup,datapath,(top level),1,1.375401,0,datapath.y[1],done
+db3ab72aa30d,max_ss_100C_1v60,setup,datapath,(chip pins),8,1.48222,0,datapath.y[1],port:result[1]
+db3ab72aa30d,max_ss_100C_1v60,setup,datapath,control,1,1.542511,0,datapath.y[1],control.busy
+db3ab72aa30d,max_ss_100C_1v60,setup,(top level),(chip pins),1,2.409064,0,done,port:done
+db3ab72aa30d,max_tt_025C_1v80,hold,datapath,datapath,13,0.326793,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,max_tt_025C_1v80,hold,(top level),(top level),1,0.337928,0,done,done
+db3ab72aa30d,max_tt_025C_1v80,hold,control,datapath,3,0.516706,0,control.busy,datapath.x[3]
+db3ab72aa30d,max_tt_025C_1v80,hold,datapath,control,1,0.561588,0,datapath.x[0],control.busy
+db3ab72aa30d,max_tt_025C_1v80,hold,(top level),(chip pins),1,1.9462,0,done,port:done
+db3ab72aa30d,max_tt_025C_1v80,hold,datapath,(chip pins),8,2.131844,0,datapath.x[0],port:result[0]
+db3ab72aa30d,max_tt_025C_1v80,setup,datapath,datapath,8,2.80913,0,datapath.x[0],datapath.y[4]
+db3ab72aa30d,max_tt_025C_1v80,setup,(chip pins),datapath,8,2.8757,0,port:start,datapath.x[7]
+db3ab72aa30d,max_tt_025C_1v80,setup,datapath,(chip pins),8,2.975774,0,datapath.y[1],port:result[1]
+db3ab72aa30d,max_tt_025C_1v80,setup,(chip pins),(top level),1,3.363007,0,port:start,done
+db3ab72aa30d,max_tt_025C_1v80,setup,(top level),(chip pins),1,3.38863,0,done,port:done
+db3ab72aa30d,max_tt_025C_1v80,setup,(chip pins),control,1,3.584764,0,port:start,control.busy
+db3ab72aa30d,min_ff_n40C_1v95,hold,(top level),(top level),1,0.110537,0,done,done
+db3ab72aa30d,min_ff_n40C_1v95,hold,datapath,datapath,13,0.113357,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,min_ff_n40C_1v95,hold,control,datapath,3,0.226354,0,control.busy,datapath.x[3]
+db3ab72aa30d,min_ff_n40C_1v95,hold,datapath,control,1,0.258455,0,datapath.x[0],control.busy
+db3ab72aa30d,min_ff_n40C_1v95,hold,(top level),(chip pins),1,1.60572,0,done,port:done
+db3ab72aa30d,min_ff_n40C_1v95,hold,datapath,(chip pins),8,1.734671,0,datapath.x[6],port:result[6]
+db3ab72aa30d,min_ff_n40C_1v95,setup,(chip pins),datapath,16,3.514258,0,port:start,datapath.x[7]
+db3ab72aa30d,min_ff_n40C_1v95,setup,datapath,(chip pins),8,3.538354,0,datapath.y[1],port:result[1]
+db3ab72aa30d,min_ff_n40C_1v95,setup,(top level),(chip pins),1,3.778344,0,done,port:done
+db3ab72aa30d,min_ff_n40C_1v95,setup,(chip pins),(top level),1,3.814756,0,port:start,done
+db3ab72aa30d,min_ff_n40C_1v95,setup,(chip pins),control,1,3.957439,0,port:start,control.busy
+db3ab72aa30d,min_ss_100C_1v60,hold,datapath,datapath,3,0.887836,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,min_ss_100C_1v60,hold,(top level),(top level),1,0.91258,0,done,done
+db3ab72aa30d,min_ss_100C_1v60,hold,(chip pins),control,1,1.07443,0,port:rst,control.busy
+db3ab72aa30d,min_ss_100C_1v60,hold,control,datapath,3,1.237192,0,control.busy,datapath.x[3]
+db3ab72aa30d,min_ss_100C_1v60,hold,(chip pins),datapath,10,1.287027,0,port:a[5],datapath.x[5]
+db3ab72aa30d,min_ss_100C_1v60,hold,(top level),(chip pins),1,2.769918,0,done,port:done
+db3ab72aa30d,min_ss_100C_1v60,hold,datapath,(chip pins),8,3.091725,0,datapath.x[6],port:result[6]
+db3ab72aa30d,min_ss_100C_1v60,setup,datapath,datapath,16,0.005795,0,datapath.x[0],datapath.y[7]
+db3ab72aa30d,min_ss_100C_1v60,setup,datapath,(top level),1,1.402249,0,datapath.y[1],done
+db3ab72aa30d,min_ss_100C_1v60,setup,datapath,(chip pins),8,1.512523,0,datapath.y[1],port:result[1]
+db3ab72aa30d,min_ss_100C_1v60,setup,datapath,control,1,1.574037,0,datapath.y[1],control.busy
+db3ab72aa30d,min_ss_100C_1v60,setup,(top level),(chip pins),1,2.43435,0,done,port:done
+db3ab72aa30d,min_tt_025C_1v80,hold,datapath,datapath,13,0.321471,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,min_tt_025C_1v80,hold,(top level),(top level),1,0.335129,0,done,done
+db3ab72aa30d,min_tt_025C_1v80,hold,control,datapath,3,0.505309,0,control.busy,datapath.x[3]
+db3ab72aa30d,min_tt_025C_1v80,hold,datapath,control,1,0.548315,0,datapath.x[0],control.busy
+db3ab72aa30d,min_tt_025C_1v80,hold,(top level),(chip pins),1,1.932917,0,done,port:done
+db3ab72aa30d,min_tt_025C_1v80,hold,datapath,(chip pins),8,2.113908,0,datapath.x[6],port:result[6]
+db3ab72aa30d,min_tt_025C_1v80,setup,datapath,datapath,10,2.837588,0,datapath.x[0],datapath.y[7]
+db3ab72aa30d,min_tt_025C_1v80,setup,(chip pins),datapath,6,2.930196,0,port:start,datapath.x[7]
+db3ab72aa30d,min_tt_025C_1v80,setup,datapath,(chip pins),8,2.993887,0,datapath.y[1],port:result[1]
+db3ab72aa30d,min_tt_025C_1v80,setup,(chip pins),(top level),1,3.394729,0,port:start,done
+db3ab72aa30d,min_tt_025C_1v80,setup,(top level),(chip pins),1,3.404148,0,done,port:done
+db3ab72aa30d,min_tt_025C_1v80,setup,(chip pins),control,1,3.614128,0,port:start,control.busy
+db3ab72aa30d,nom_ff_n40C_1v95,hold,(top level),(top level),1,0.111489,0,done,done
+db3ab72aa30d,nom_ff_n40C_1v95,hold,datapath,datapath,13,0.115202,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,nom_ff_n40C_1v95,hold,control,datapath,3,0.230498,0,control.busy,datapath.x[3]
+db3ab72aa30d,nom_ff_n40C_1v95,hold,datapath,control,1,0.263104,0,datapath.x[0],control.busy
+db3ab72aa30d,nom_ff_n40C_1v95,hold,(top level),(chip pins),1,1.610078,0,done,port:done
+db3ab72aa30d,nom_ff_n40C_1v95,hold,datapath,(chip pins),8,1.740993,0,datapath.x[0],port:result[0]
+db3ab72aa30d,nom_ff_n40C_1v95,setup,(chip pins),datapath,16,3.49454,0,port:start,datapath.x[7]
+db3ab72aa30d,nom_ff_n40C_1v95,setup,datapath,(chip pins),8,3.532174,0,datapath.y[1],port:result[1]
+db3ab72aa30d,nom_ff_n40C_1v95,setup,(top level),(chip pins),1,3.773126,0,done,port:done
+db3ab72aa30d,nom_ff_n40C_1v95,setup,(chip pins),(top level),1,3.804149,0,port:start,done
+db3ab72aa30d,nom_ff_n40C_1v95,setup,(chip pins),control,1,3.947844,0,port:start,control.busy
+db3ab72aa30d,nom_ss_100C_1v60,hold,datapath,datapath,3,0.893201,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,nom_ss_100C_1v60,hold,(top level),(top level),1,0.91529,0,done,done
+db3ab72aa30d,nom_ss_100C_1v60,hold,(chip pins),control,1,1.070198,0,port:rst,control.busy
+db3ab72aa30d,nom_ss_100C_1v60,hold,control,datapath,3,1.247813,0,control.busy,datapath.x[3]
+db3ab72aa30d,nom_ss_100C_1v60,hold,(chip pins),datapath,10,1.282113,0,port:a[5],datapath.x[5]
+db3ab72aa30d,nom_ss_100C_1v60,hold,(top level),(chip pins),1,2.780086,0,done,port:done
+db3ab72aa30d,nom_ss_100C_1v60,hold,datapath,(chip pins),8,3.10672,0,datapath.x[0],port:result[0]
+db3ab72aa30d,nom_ss_100C_1v60,setup,datapath,datapath,16,-0.010846,1,datapath.x[0],datapath.y[7]
+db3ab72aa30d,nom_ss_100C_1v60,setup,datapath,(top level),1,1.38889,0,datapath.y[1],done
+db3ab72aa30d,nom_ss_100C_1v60,setup,datapath,(chip pins),8,1.498083,0,datapath.y[1],port:result[1]
+db3ab72aa30d,nom_ss_100C_1v60,setup,datapath,control,1,1.55875,0,datapath.y[1],control.busy
+db3ab72aa30d,nom_ss_100C_1v60,setup,(top level),(chip pins),1,2.422555,0,done,port:done
+db3ab72aa30d,nom_tt_025C_1v80,hold,datapath,datapath,13,0.324337,0,datapath.y[2],datapath.y[2]
+db3ab72aa30d,nom_tt_025C_1v80,hold,(top level),(top level),1,0.33643,0,done,done
+db3ab72aa30d,nom_tt_025C_1v80,hold,control,datapath,3,0.511467,0,control.busy,datapath.x[3]
+db3ab72aa30d,nom_tt_025C_1v80,hold,datapath,control,1,0.555031,0,datapath.x[0],control.busy
+db3ab72aa30d,nom_tt_025C_1v80,hold,(top level),(chip pins),1,1.938806,0,done,port:done
+db3ab72aa30d,nom_tt_025C_1v80,hold,datapath,(chip pins),8,2.12323,0,datapath.x[0],port:result[0]
+db3ab72aa30d,nom_tt_025C_1v80,setup,datapath,datapath,8,2.826869,0,datapath.x[0],datapath.y[7]
+db3ab72aa30d,nom_tt_025C_1v80,setup,(chip pins),datapath,8,2.90153,0,port:start,datapath.x[7]
+db3ab72aa30d,nom_tt_025C_1v80,setup,datapath,(chip pins),8,2.985523,0,datapath.y[1],port:result[1]
+db3ab72aa30d,nom_tt_025C_1v80,setup,(chip pins),(top level),1,3.37801,0,port:start,done
+db3ab72aa30d,nom_tt_025C_1v80,setup,(top level),(chip pins),1,3.39717,0,done,port:done
+db3ab72aa30d,nom_tt_025C_1v80,setup,(chip pins),control,1,3.598591,0,port:start,control.busy

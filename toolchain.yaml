@@ -1,0 +1,8 @@
+# Pinned tool versions. They are part of every run's hash, so changing one
+# makes every run a new run.
+librelane_version: 3.0.19
+image: ghcr.io/librelane/librelane@sha256:c5b5b12e134e8d3ca454b368a1d2b8c704a7ea60e3ef257d69c94b579b189dc9
+pdk: sky130A
+pdk_family: sky130
+pdk_hash: 8afc8346a57fe1ab7934ba5a6056ea8b43078e71
+scl: sky130_fd_sc_hd

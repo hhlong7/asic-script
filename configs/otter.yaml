@@ -1,0 +1,30 @@
+# OTTER: a small multicycle RV32I core. Its RTL is not in this repo; point
+# these paths at your copy. The memory stays outside the block (otter_core.sv).
+name: otter
+design:
+  top: otter_core
+  clock: CLK
+  sources:
+    - ../designs/otter/otter_core.sv
+    - ~/Documents/Sophomore/OTTER233/PC.sv
+    - ~/Documents/Sophomore/OTTER233/PC_MUX.sv
+    - ~/Documents/Sophomore/OTTER233/PC_REG.sv
+    - ~/Documents/Sophomore/OTTER233/REG_FILE.sv
+    - ~/Documents/Sophomore/OTTER233/FourMux.sv
+    - ~/Documents/Sophomore/OTTER233/TwoMux.sv
+    - ~/Documents/Sophomore/OTTER233/ALU.sv
+    - ~/Documents/Sophomore/OTTER233/BAG.sv
+    - ~/Documents/Sophomore/OTTER233/BCG.sv
+    - ~/Documents/Sophomore/OTTER233/CU_DCDR.sv
+    - ~/Documents/Sophomore/OTTER233/CU_FSM.sv
+    - ~/Documents/Sophomore/OTTER233/ImmediateGenerator.sv
+flow:
+  USE_SLANG: true
+knobs:
+  flow:
+    CLOCK_PERIOD: [50, 40]
+    FP_CORE_UTIL: [40]
+    SYNTH_STRATEGY: ["AREA 0"]
+run:
+  jobs: 2
+  timeout_minutes: 60

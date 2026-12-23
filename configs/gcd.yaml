@@ -1,0 +1,20 @@
+# Smoke test: a tiny design, six runs, a few minutes in total.
+name: gcd
+design:
+  top: gcd
+  clock: clk
+  sources:
+    - ../designs/gcd/gcd.sv
+    - ../designs/gcd/gcd_control.sv
+    - ../designs/gcd/gcd_datapath.sv
+flow:                       # any LibreLane setting, by its LibreLane name
+  USE_SLANG: true
+  FP_CORE_UTIL: 40
+knobs:                      # every combination is run
+  flow:
+    CLOCK_PERIOD: [10, 6, 4]
+  parameters:
+    WIDTH: [8, 16]
+run:
+  jobs: 3
+  timeout_minutes: 20

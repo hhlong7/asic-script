@@ -1,0 +1,6 @@
+DESIGN_NAME: gcd
+CLOCK_PORT: clk
+USE_SLANG: true
+VERILOG_FILES: [/design/gcd.sv, /design/gcd_control.sv, /design/gcd_datapath.sv]
+CLOCK_PERIOD: 10
+FP_CORE_UTIL: 99
