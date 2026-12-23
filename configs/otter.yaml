@@ -20,11 +20,18 @@ design:
     - ~/Documents/Sophomore/OTTER233/ImmediateGenerator.sv
 flow:
   USE_SLANG: true
+  FP_CORE_UTIL: 40
+  # Repair timing at the two worst corners instead of all nine, which is much
+  # faster. The final timing check still covers all nine.
+  RSZ_CORNERS: [max_ss_100C_1v60, min_ff_n40C_1v95]
+  CTS_CORNERS: [max_ss_100C_1v60, min_ff_n40C_1v95]
 knobs:
   flow:
-    CLOCK_PERIOD: [50, 40]
-    FP_CORE_UTIL: [40]
-    SYNTH_STRATEGY: ["AREA 0"]
+    # Extra hold slack (ns) the tool adds buffers to reach. 0.1 is LibreLane's
+    # default. Most registers here hold their value through a very short loop,
+    # so the default adds a buffer to nearly every one.
+    PL_RESIZER_HOLD_SLACK_MARGIN: [0.02, 0.1]
+    CLOCK_PERIOD: [50, 40, 30]
 run:
-  jobs: 2
-  timeout_minutes: 60
+  jobs: 3
+  timeout_minutes: 90

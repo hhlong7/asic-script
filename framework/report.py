@@ -38,7 +38,8 @@ def number(row, column):
 
 
 def label(row, knobs):
-    known = {"CLOCK_PERIOD": "{} ns", "FP_CORE_UTIL": "{}% util", "SYNTH_STRATEGY": "{}"}
+    known = {"CLOCK_PERIOD": "{} ns", "FP_CORE_UTIL": "{}% util", "SYNTH_STRATEGY": "{}",
+             "PL_RESIZER_HOLD_SLACK_MARGIN": "hold margin {}"}
     parts = [known.get(knob, knob + " {}").format(row[knob]) for knob in knobs]
     return ", ".join(parts) or "default"
 
