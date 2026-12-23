@@ -9,7 +9,46 @@ synthesis, place and route, timing, DRC and LVS. This repo adds the sweep: run
 tracking, resuming, one table for all runs, critical paths grouped by module,
 and plots.
 
-<!-- RESULTS -->
+## Results: the OTTER core
+
+OTTER is a small multicycle RV32I processor from a Cal Poly course (original
+top level by Diego Renato Curiel). Only the core is laid out; its memory stays outside.
+
+![Slack at each corner for the three fastest passing runs](reports/otter-speed/slack_heatmap.png)
+
+**It passes at 28.6 MHz** (35 ns), with 0.96 ns of setup slack and 0.025 ns of
+hold slack at the worst corners, no DRC errors and a clean LVS. That was the
+fastest clock tried. Its slack suggests about 30 MHz, which no run has confirmed.
+
+**Asking for more setup margin early turned a failing 40 ns run into a passing one.**
+LibreLane fixes slow paths before routing, using estimated wire delays. At 40 ns
+it saw nothing to fix, then the routed design missed by 3.5 ns. Telling it to aim for
+4 ns to spare (`PL_RESIZER_SETUP_SLACK_MARGIN`) fixed that for 0.1% more cell area,
+and 35 ns passed too.
+
+| Setup margin asked for | Clock | Setup slack after routing | Cell area |
+| --- | --- | --- | --- |
+| 0.05 ns (default) | 40 ns | -3.47 ns, **fail** | 84,889 µm² |
+| 4 ns | 40 ns | 0.99 ns, pass | 84,983 µm² |
+| 4 ns | 35 ns | 0.96 ns, pass | 85,204 µm² |
+
+**The default hold margin costs 12% more cell area.** At 50 ns, a hold margin of
+0.1 ns added 1,031 buffers and 0.02 ns added 32. Both pass at all nine corners,
+but 0.02 leaves only 0.025 ns to spare.
+
+**The slowest path is an instruction bit in, through the register file and ALU, to
+the address output**, all in one cycle. Registering that address is the first
+thing to try for more speed, though it would change how the core talks to memory.
+
+The runs also have about 400 maximum-slew and 4 maximum-capacitance warnings
+each. These are not part of the pass rule here and would need fixing before
+making a chip.
+
+Full reports: [OTTER hold margin](reports/otter/report.md),
+[OTTER speed](reports/otter-speed/report.md), [GCD](reports/gcd/report.md).
+To reproduce them, run `uv run sweep.py all` on the matching file in `configs/`.
+The OTTER files expect the core's RTL, which is not in this repo; edit the paths
+to point at your copy.
 
 ## Setup
 
@@ -106,6 +145,10 @@ The reasons behind the choices are in [docs/design.md](docs/design.md).
 - Paths are grouped by where they start and end. Synthesis removes the names of
   the logic in between.
 - One clock per design, and SKY130 only.
+- Max slew and max capacitance violations are in the CSV but do not fail a run.
+- Run times and `timeout_minutes` count time the computer spends asleep. On a
+  laptop, keep it plugged in with the lid open and start with `caffeinate -i`. The
+  times in the OTTER speed report are inflated by this.
 
 ## Tests
 
