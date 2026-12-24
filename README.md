@@ -53,23 +53,29 @@ to point at your copy.
 ## Setup
 
 Needs Docker, [uv](https://docs.astral.sh/uv/) and about 10 GB of disk for the
-tools and the SKY130 files.
+tools and the SKY130 files. Developed on an Apple silicon Mac; not yet tried on
+another machine.
 
 ```bash
+git clone https://github.com/hhlong7/asic-script.git
+cd asic-script
 uv sync
 uv run sweep.py setup                    # once: get LibreLane and SKY130
 uv run sweep.py all configs/gcd.yaml     # smoke test, six small runs
 ```
 
-The report is `reports/gcd/report.md`. Each run's layout is in
-`runs/gcd/<run id>/runs/flow/final/gds/`.
+Docker must be running. The report is `reports/gcd/report.md`.
 
 Tool versions are pinned in [toolchain.yaml](toolchain.yaml). `setup` makes that
 SKY130 version the active one in `~/.ciel`; set `PDK_ROOT` to use another folder.
 
-## Run your own design
+## How to run your own design
 
-Copy a file from `configs/` and edit it. Nothing else changes.
+Your design can stay in its own folder. You only add one config file here.
+Simulate the design first: this flow checks that it can be built and meets
+timing, not that it does the right thing.
+
+**1. Write a config.** Save this as `configs/mycore.yaml` with your own names:
 
 ```yaml
 name: mycore
@@ -79,11 +85,54 @@ design:
   sources: [~/mycore/rtl/*.sv]
 flow:                       # any LibreLane setting, by its LibreLane name
   USE_SLANG: true           # the better SystemVerilog front end
+  FP_CORE_UTIL: 40          # percent of the core area filled with cells
 knobs:                      # every combination is run
   flow:
-    CLOCK_PERIOD: [20, 15]  # ns
-    FP_CORE_UTIL: [30, 50]  # percent of the core area filled with cells
+    CLOCK_PERIOD: [50, 40, 30]   # ns
+run:
+  jobs: 3                   # runs at the same time
 ```
+
+**2. Preview.** Lists the runs without starting any:
+
+```bash
+uv run sweep.py run configs/mycore.yaml --dry-run
+```
+
+**3. Quick check.** Synthesis and pre-layout timing only. It finds wrong paths and
+code that does not synthesize before you spend time on layout:
+
+```bash
+uv run sweep.py run configs/mycore.yaml --screen
+```
+
+**4. Run everything.** If it stops, run it again and it continues:
+
+```bash
+uv run sweep.py all configs/mycore.yaml
+```
+
+**5. Read the report and take the GDS.** `reports/mycore/report.md` lists every run
+with its timing, area, power and slowest paths. Pick a run marked **pass**; its
+layout is in `runs/mycore/<run id>/runs/flow/final/gds/`. A failed run can have a
+GDS too, so check the result first.
+
+`runs/` can reach several GB and is not in git. Copy out any GDS you want before
+deleting it. After that, `run` starts from zero. Do not use `parse` or `paths`
+until you have run the sweep again: they only see the runs that are still there.
+
+### If something goes wrong
+
+| Problem | Try |
+| --- | --- |
+| Every run fails setup | Longer clock periods |
+| Every run passes | Shorter clock periods |
+| Timing is fine before routing, then fails | Set `PL_RESIZER_SETUP_SLACK_MARGIN` to a bit more than the miss |
+| Stuck adding hold buffers | Copy the `RSZ_CORNERS`, `CTS_CORNERS` and `PL_RESIZER_HOLD_SLACK_MARGIN` lines from [otter-speed.yaml](configs/otter-speed.yaml) |
+| Huge area or very slow synthesis | Look for a memory inside the block (see below) |
+| A run failed and you fixed the cause | Add `--retry-failed` |
+
+### All config keys
 
 | Key | Meaning |
 | --- | --- |
